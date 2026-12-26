@@ -1,1 +1,0 @@
-export{qt as default}from"./konular-CuCFXYIZ.js";

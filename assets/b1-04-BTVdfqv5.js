@@ -1,1 +1,0 @@
-export{kc as default}from"./konular-CuCFXYIZ.js";

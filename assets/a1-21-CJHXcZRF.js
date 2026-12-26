@@ -1,1 +1,0 @@
-export{Fm as default}from"./konular-CuCFXYIZ.js";

@@ -1,0 +1,1 @@
+export{qg as default}from"./konular-CWKXpihN.js";

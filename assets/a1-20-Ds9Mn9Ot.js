@@ -1,1 +1,0 @@
-export{Gm as default}from"./konular-CuCFXYIZ.js";

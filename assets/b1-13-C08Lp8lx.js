@@ -1,0 +1,1 @@
+export{qo as default}from"./konular-CWKXpihN.js";

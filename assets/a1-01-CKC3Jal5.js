@@ -1,1 +1,0 @@
-export{yv as default}from"./konular-CuCFXYIZ.js";

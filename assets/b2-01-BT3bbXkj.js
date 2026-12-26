@@ -1,1 +1,0 @@
-export{Ti as default}from"./konular-CuCFXYIZ.js";

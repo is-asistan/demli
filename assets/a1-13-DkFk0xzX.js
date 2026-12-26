@@ -1,1 +1,0 @@
-export{sg as default}from"./konular-CuCFXYIZ.js";

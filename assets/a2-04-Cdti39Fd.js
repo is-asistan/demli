@@ -1,1 +1,0 @@
-export{lp as default}from"./konular-CuCFXYIZ.js";

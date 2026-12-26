@@ -1,1 +1,0 @@
-export{Z as default}from"./konular-CuCFXYIZ.js";

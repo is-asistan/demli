@@ -1,1 +1,0 @@
-export{Nf as default}from"./konular-CuCFXYIZ.js";

@@ -1,0 +1,1 @@
+export{Fi as default}from"./konular-CWKXpihN.js";

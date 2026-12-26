@@ -1,1 +1,0 @@
-export{Cf as default}from"./konular-CuCFXYIZ.js";

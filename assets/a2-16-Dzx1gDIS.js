@@ -1,1 +1,0 @@
-export{Zu as default}from"./konular-CuCFXYIZ.js";

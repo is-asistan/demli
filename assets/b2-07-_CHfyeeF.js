@@ -1,0 +1,1 @@
+export{yr as default}from"./konular-CWKXpihN.js";
