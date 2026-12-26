@@ -1,0 +1,1 @@
+export{Yp as default}from"./konular-BnpQDfbp.js";

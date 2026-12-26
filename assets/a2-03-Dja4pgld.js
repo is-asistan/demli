@@ -1,1 +1,0 @@
-export{yp as default}from"./konular-CWKXpihN.js";

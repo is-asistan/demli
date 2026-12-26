@@ -1,0 +1,1 @@
+export{Lg as default}from"./konular-BnpQDfbp.js";

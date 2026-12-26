@@ -1,0 +1,1 @@
+export{Cf as default}from"./konular-BnpQDfbp.js";

@@ -1,0 +1,1 @@
+export{Gi as default}from"./konular-BnpQDfbp.js";

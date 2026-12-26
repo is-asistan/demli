@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-Bgz2D8z5.js","./dist-B1JK2BgV.js"])))=>i.map(i=>d[i]);
-import{i as e}from"./dist-B1JK2BgV.js";import{t}from"./preload-helper-R788qrqa.js";var n=e(`SpeechRecognition`,{web:()=>t(()=>import(`./web-Bgz2D8z5.js`).then(e=>new e.SpeechRecognitionWeb),__vite__mapDeps([0,1]),import.meta.url)});export{n as SpeechRecognition};

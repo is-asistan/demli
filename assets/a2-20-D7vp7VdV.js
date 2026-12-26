@@ -1,1 +1,0 @@
-export{du as default}from"./konular-CWKXpihN.js";

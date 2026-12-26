@@ -1,1 +1,0 @@
-export{Tm as default}from"./konular-CWKXpihN.js";

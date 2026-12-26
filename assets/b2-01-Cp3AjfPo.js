@@ -1,0 +1,1 @@
+export{Ti as default}from"./konular-BnpQDfbp.js";

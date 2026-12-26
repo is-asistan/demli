@@ -1,0 +1,1 @@
+export{ai as default}from"./konular-BnpQDfbp.js";

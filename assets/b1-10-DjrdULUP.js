@@ -1,1 +1,0 @@
-export{Cs as default}from"./konular-CWKXpihN.js";

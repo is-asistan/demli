@@ -1,1 +1,0 @@
-export{Vh as default}from"./konular-CWKXpihN.js";

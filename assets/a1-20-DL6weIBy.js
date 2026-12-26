@@ -1,0 +1,1 @@
+export{Gm as default}from"./konular-BnpQDfbp.js";

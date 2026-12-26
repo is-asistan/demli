@@ -1,0 +1,1 @@
+export{am as default}from"./konular-BnpQDfbp.js";

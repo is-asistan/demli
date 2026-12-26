@@ -1,0 +1,1 @@
+export{Va as default}from"./konular-BnpQDfbp.js";

@@ -1,1 +1,0 @@
-export{Gi as default}from"./konular-CWKXpihN.js";

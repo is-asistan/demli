@@ -1,1 +1,0 @@
-export{Va as default}from"./konular-CWKXpihN.js";
