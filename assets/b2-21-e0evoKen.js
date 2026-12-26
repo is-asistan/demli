@@ -1,0 +1,1 @@
+export{V as default}from"./konular-CuCFXYIZ.js";

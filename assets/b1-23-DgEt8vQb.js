@@ -1,0 +1,1 @@
+export{ta as default}from"./konular-CuCFXYIZ.js";

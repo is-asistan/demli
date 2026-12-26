@@ -1,0 +1,1 @@
+export{ja as default}from"./konular-CuCFXYIZ.js";

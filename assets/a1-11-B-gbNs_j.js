@@ -1,0 +1,1 @@
+export{Dg as default}from"./konular-CuCFXYIZ.js";
